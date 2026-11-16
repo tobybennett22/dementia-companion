@@ -1,3 +1,4 @@
+import DailyRoutineChecklist from "@/components/daily-routine-checklist";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Calendar, ListChecks, NotebookText, Puzzle, Smile, Map } from "lucide-react";
 
@@ -46,12 +47,14 @@ export default function StrategiesPage() {
         </p>
       </div>
 
+      <DailyRoutineChecklist />
+
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {strategies.map((strategy, index) => (
           <Card key={index} className="flex flex-col">
             <CardHeader className="flex flex-row items-center gap-4 space-y-0">
               <div className="p-3 rounded-full bg-primary/20 text-primary-foreground">
-                 <strategy.icon className="w-6 h-6 text-accent" />
+                <strategy.icon className="w-6 h-6 text-accent" />
               </div>
               <CardTitle className="font-headline">{strategy.title}</CardTitle>
             </CardHeader>

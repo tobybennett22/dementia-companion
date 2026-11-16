@@ -3,7 +3,11 @@
 @tailwind utilities;
 
 body {
-  font-family: 'PT Sans', sans-serif;
+  font-family: var(--font-pt-sans), 'PT Sans', sans-serif;
+}
+
+html.large-text {
+  font-size: 118%;
 }
 
 @layer base {
